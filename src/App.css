@@ -1,0 +1,56 @@
+body {
+  background-color:  #001F3F;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  color: #ddd;
+  text-align: center;
+  padding: 10px;
+}
+#generate-otp-button {
+ margin-top: 0.8rem;
+ padding: 0.6rem 0.8rem;
+ font-size: 0.9rem;
+ font-weight: 700;
+ color: #ddd;
+ cursor: pointer;
+ position: relative;
+ background-color: transparent;
+ border: 2px solid rgb(252, 70, 100);
+ border-radius: 2px;
+ text-decoration: none;
+ overflow: hidden;
+ z-index: 1;
+}
+
+#generate-otp-button::before {
+ content: "";
+ position: absolute;
+ left: 0;
+ top: 0;
+ width: 100%;
+ height: 100%;
+ background-color: rgb(252, 70, 100);
+ transform: translateX(-100%);
+ transition: all .3s;
+ z-index: -1;
+}
+
+#generate-otp-button:hover::before {
+ transform: translateX(0);
+}
+
+@media (min-width: 600px) {
+  html {
+    font-size: 20px;
+  }
+  body {
+    margin-top: 100px;
+  }
+  #generate-otp-button::before {
+    height: 100%;
+    width: 110%;
+  }
+}
